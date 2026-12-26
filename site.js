@@ -46,16 +46,24 @@ function sponsors() {
     </div>
   </section>`
 }
+function socialLinks() {
+  return redes.map(([name, icon, url]) => {
+    const glyph = `<span aria-hidden="true">&#x${icon};</span>`
+    return url
+      ? `<a href="${url}" aria-label="Seguir o Cafezal no ${name}" title="${name}" target="_blank" rel="noopener">${glyph}</a>`
+      : `<span role="img" aria-label="${name} sem link cadastrado" title="${name} sem link cadastrado">${glyph}</span>`
+  }).join('')
+}
+document.querySelector('footer .networks').innerHTML = socialLinks()
+
 function home() {
   return `<div class="latest">${carousel('Notícias do Cafezal', cards(), 'noticias', 'Ver todas as notícias')}</div>
     <div class="squads">${carousel('Elenco 2026', athletes(), 'elenco', 'Ver elenco completo')}</div>
     <section class="wrap section"><div class="heading"><h2>Álbuns</h2><a href="#albuns">Ver todos</a></div>${albums()}</section>
-    <section class="channel" aria-labelledby="social-title">${image('torcida')}<div class="wrap">
+    <section class="channel" aria-labelledby="social-title"><div class="wrap">
       <h2 id="social-title">Siga o Cafezal nas redes sociais</h2>
-      <p>Acompanhe os jogos, a torcida e os bastidores do clube.</p>
-      <a class="btn social" href="${instagram}" target="_blank" rel="noopener">
-        <span class="instagram" aria-hidden="true"></span>Instagram <span>@cafezal1987</span>
-      </a></div></section>
+      <div class="networks">${socialLinks()}</div>
+    </div></section>
     ${sponsors()}`
 }
 function albums() {

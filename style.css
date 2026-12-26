@@ -1,6 +1,7 @@
 @font-face{font-family:Barlow;src:url(assets/barlow.ttf);font-display:swap}
 @font-face{font-family:Barlow;src:url(assets/bold.ttf);font-weight:700;font-display:swap}
 @font-face{font-family:Display;src:url(assets/display.ttf);font-weight:800;font-style:italic;font-display:swap}
+@font-face{font-family:Brands;src:url(assets/fa-brands-400.woff2) format("woff2");font-display:swap}
 :root{
   --navy:#061c40;
   --blue:#103cbb;
@@ -53,7 +54,7 @@ nav{gap:clamp(12px,1.35vw,24px);flex-wrap:wrap}
 .prev{transform:rotate(180deg)}
 .arrow:hover{background:var(--blue);color:white;border-color:var(--blue)}
 body:has(#cover:not([hidden])) header{background:#061c4099;backdrop-filter:blur(16px);margin-bottom:-100px}
-.stadium,.campaign,.channel{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:white}
+.stadium,.campaign{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:white}
 .stadium{min-height:clamp(540px,49vw,820px);display:flex;align-items:center;background:linear-gradient(115deg,#071641 0%,#07266d 45%,#0a39e9 100%)}
 .stadium img{position:absolute;inset:0 0 0 auto;width:62%;height:100%;object-position:50% 2%;clip-path:polygon(25% 0,100% 0,100% 100%,0 100%);z-index:-1}
 .stadium::before{content:"";position:absolute;inset:0;background:#d41432;clip-path:polygon(51% 0,53.6% 0,38% 100%,35.4% 100%);z-index:-1}
@@ -63,15 +64,14 @@ body:has(#cover:not([hidden])) header{background:#061c4099;backdrop-filter:blur(
 .stadium .btn,.store{background:#cc102f;color:white}
 .stadium .btn:hover,header .store:hover{background:#aa0624}
 .campaign{display:flex;align-items:center;min-height:clamp(320px,31vw,520px);background:var(--blue)}
-.campaign img,.channel img,.channel::after,.campaign::after{position:absolute;inset:0;height:100%;z-index:-1}
+.campaign img,.campaign::after{position:absolute;inset:0;height:100%;z-index:-1}
 .campaign img{left:auto;width:65%;object-position:50% 50%}
-.campaign::after,.channel::after{content:"";background:linear-gradient(105deg,#0347b4 10%,#075bdb 34%,#075bdbbb 49%,transparent 70%)}
+.campaign::after{content:"";background:linear-gradient(105deg,#0347b4 10%,#075bdb 34%,#075bdbbb 49%,transparent 70%)}
 .campaign .wrap{padding-block:32px}
 .campaign h2{font-size:clamp(50px,6.5vw,106px);max-width:49%;margin:12px 0 28px}
 .campaign .wrap>span:first-child{font-size:clamp(16px,1.5vw,24px);font-weight:bold}
 .campaign .btn,.latest .btn,.squads .btn{background:white;color:var(--blue)}
 .campaign:hover .btn,.latest .btn:hover,.squads .btn:hover{background:var(--sky);color:var(--navy)}
-.channel::after{background:linear-gradient(90deg,var(--navy),#061c40aa 45%,transparent 80%)}
 .source{display:block;width:fit-content;margin-top:18px;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 time,.card b,.heading>a,.back{font-size:15px;font-weight:bold;color:var(--blue)}
 .controls{gap:10px}
@@ -103,14 +103,17 @@ figure img[src$="acesso.jpg"]{object-position:center 48%}
 .player{display:flex;align-items:center;padding:34px 24px;background:#0d306d;border-left:5px solid #d41432;color:white}
 .player p{margin:8px 0 0;color:#e6edff}
 .player h3{font-size:28px}
-.channel{padding:78px 0}
-.channel h2{max-width:12em;text-wrap:balance}
-.channel p{font-size:20px;max-width:26em}
-.social{gap:10px;background:white;color:var(--navy);padding:14px 20px}
-.social:hover{background:var(--blue);color:white}
-.instagram{width:21px;height:21px;border:2px solid;border-radius:6px;position:relative;display:grid;place-items:center}
-.instagram::before{content:"";width:7px;height:7px;border:2px solid;border-radius:50%}
-.instagram::after{content:"";width:3px;height:3px;background:currentColor;border-radius:50%;position:absolute;top:2px;right:2px}
+.channel{padding:64px 0;background:var(--blue);color:white;border-bottom:5px solid #d41432}
+.channel .wrap,.networks{display:flex;align-items:center;justify-content:center;gap:22px}
+.channel .wrap{gap:40px;flex-wrap:wrap;text-align:center}
+.channel h2{text-wrap:balance}
+.networks{font:36px/1 Brands,sans-serif}
+.networks>a,.networks>span{display:grid;place-items:center;min-width:44px;min-height:44px}
+.networks>span{opacity:.62}
+.networks a:hover{color:var(--sky)}
+.foot .networks{font-size:21px;gap:0;justify-content:flex-start}
+.foot .networks a{display:grid;margin:0;color:white}
+.foot .networks>*{min-width:36px}
 .sponsors{background:#080a0f;color:white;text-align:center}
 .logos{display:grid;grid-template-columns:repeat(8,1fr);align-items:center;justify-items:center;gap:20px 8px;margin:34px 0}
 .logos span{
@@ -170,7 +173,7 @@ dialog .controls{justify-content:center;padding:15px}
 @media(max-width:850px){
   .foot{grid-template-columns:repeat(4,1fr)}
   .foot>div:last-child{grid-column:2/-1}
-  .channel h2,.channel p{max-width:60%}
+  .channel .wrap{gap:22px}
   .logos{grid-template-columns:repeat(4,1fr)}
   .fixtures{height:106px}
   #game{display:grid;grid-template-columns:1fr 1fr;row-gap:6px}
@@ -223,13 +226,9 @@ dialog .controls{justify-content:center;padding:15px}
   .card h3{font-size:30px}
   .card p{margin:10px 0}
   .foot{grid-template-columns:1fr 1fr}
-  .channel{padding:150px 0 40px}
-  .channel h2,.channel p{max-width:none}
-  .channel p{font-size:17px}
-  .social{padding:12px 14px;font-size:15px}
+  .channel{padding:40px 0}
+  .networks{gap:10px;font-size:28px}
   .foot>div:last-child{grid-column:1/-1}
-  .channel::after{background:linear-gradient(0deg,#061c40 5%,#061c40bb 45%,transparent 90%)}
-  .channel img{object-position:65% center}
   .campaign img{object-position:50% 36%}
 }
 @media(max-width:360px){

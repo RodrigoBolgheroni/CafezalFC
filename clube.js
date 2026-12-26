@@ -1,5 +1,12 @@
 const liga = 'https://uniligas.com.br/times/375?campeonato_id=37'
 const instagram = 'https://www.instagram.com/cafezal1987/'
+const redes = [
+  ['Facebook', 'f39e'],
+  ['Instagram', 'f16d', instagram],
+  ['YouTube', 'f167'],
+  ['TikTok', 'e07b'],
+  ['X', 'e61b']
+]
 
 // Centros dos logos no cartaz de 9 de julho (1080 × 1350).
 const patrocinadores = [
