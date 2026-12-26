@@ -104,7 +104,13 @@ figure img[src$="acesso.jpg"]{object-position:center 48%}
 .player p{margin:8px 0 0;color:#e6edff}
 .player h3{font-size:28px}
 .channel{padding:78px 0}
-.channel p{font-size:20px}
+.channel h2{max-width:12em;text-wrap:balance}
+.channel p{font-size:20px;max-width:26em}
+.social{gap:10px;background:white;color:var(--navy);padding:14px 20px}
+.social:hover{background:var(--blue);color:white}
+.instagram{width:21px;height:21px;border:2px solid;border-radius:6px;position:relative;display:grid;place-items:center}
+.instagram::before{content:"";width:7px;height:7px;border:2px solid;border-radius:50%}
+.instagram::after{content:"";width:3px;height:3px;background:currentColor;border-radius:50%;position:absolute;top:2px;right:2px}
 .sponsors{background:#080a0f;color:white;text-align:center}
 .logos{display:grid;grid-template-columns:repeat(8,1fr);align-items:center;justify-items:center;gap:20px 8px;margin:34px 0}
 .logos span{
@@ -127,7 +133,7 @@ figure img[src$="acesso.jpg"]{object-position:center 48%}
 .logos span:nth-child(16){--w:160;--h:50;width:100%;filter:brightness(1.8)}
 .sponsors .source{margin:0 auto;color:#c6d8ff}
 footer{padding:55px 0 28px}
-.foot{grid-template-columns:repeat(4,1fr);margin-bottom:40px;align-items:start}
+.foot{grid-template-columns:1fr 1fr 1fr 1fr 1.5fr;margin-bottom:40px;align-items:start}
 .foot div a,.foot b,.foot small{display:block;margin-bottom:8px}
 footer small,.foot div a{color:#c5d5ec}
 
@@ -162,6 +168,9 @@ dialog .controls{justify-content:center;padding:15px}
   .league,.when{font-size:15px}
 }
 @media(max-width:850px){
+  .foot{grid-template-columns:repeat(4,1fr)}
+  .foot>div:last-child{grid-column:2/-1}
+  .channel h2,.channel p{max-width:60%}
   .logos{grid-template-columns:repeat(4,1fr)}
   .fixtures{height:106px}
   #game{display:grid;grid-template-columns:1fr 1fr;row-gap:6px}
@@ -215,6 +224,10 @@ dialog .controls{justify-content:center;padding:15px}
   .card p{margin:10px 0}
   .foot{grid-template-columns:1fr 1fr}
   .channel{padding:150px 0 40px}
+  .channel h2,.channel p{max-width:none}
+  .channel p{font-size:17px}
+  .social{padding:12px 14px;font-size:15px}
+  .foot>div:last-child{grid-column:1/-1}
   .channel::after{background:linear-gradient(0deg,#061c40 5%,#061c40bb 45%,transparent 90%)}
   .channel img{object-position:65% center}
   .campaign img{object-position:50% 36%}

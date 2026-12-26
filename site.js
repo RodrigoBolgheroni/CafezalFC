@@ -50,8 +50,12 @@ function home() {
   return `<div class="latest">${carousel('Notícias do Cafezal', cards(), 'noticias', 'Ver todas as notícias')}</div>
     <div class="squads">${carousel('Elenco 2026', athletes(), 'elenco', 'Ver elenco completo')}</div>
     <section class="wrap section"><div class="heading"><h2>Álbuns</h2><a href="#albuns">Ver todos</a></div>${albums()}</section>
-    <section class="channel">${image('torcida')}<div class="wrap"><h2>Torcida do Cafezal</h2><p>Veja os bastidores no Instagram do clube.</p>
-      <a class="btn" href="${instagram}" target="_blank" rel="noopener">@cafezal1987</a></div></section>
+    <section class="channel" aria-labelledby="social-title">${image('torcida')}<div class="wrap">
+      <h2 id="social-title">Siga o Cafezal nas redes sociais</h2>
+      <p>Acompanhe os jogos, a torcida e os bastidores do clube.</p>
+      <a class="btn social" href="${instagram}" target="_blank" rel="noopener">
+        <span class="instagram" aria-hidden="true"></span>Instagram <span>@cafezal1987</span>
+      </a></div></section>
     ${sponsors()}`
 }
 function albums() {
