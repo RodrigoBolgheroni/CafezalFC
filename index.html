@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Costa Azul FC</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="clube.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <section class="wrap fixtures" aria-label="Agenda de jogos">
+    <button class="arrow prev" data-game="-1" aria-label="Jogo anterior"></button>
+    <div id="game" aria-live="polite"></div>
+    <button class="arrow" data-game="1" aria-label="Próximo jogo"></button>
+  </section>
+  <header>
+    <div class="wrap bar">
+      <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i></i></button>
+      <nav id="nav" aria-label="Principal">
+        <a href="#historia">História</a>
+        <details><summary>Notícias</summary><div><a href="#noticias">Futebol masculino</a><a href="#noticias-f">Futebol feminino</a></div></details>
+        <details><summary>Futebol</summary><div><a href="#masculino">Masculino</a><a href="#feminino">Feminino</a></div></details>
+        <a href="#ingressos">Ingressos</a>
+        <a href="#albuns">Álbuns</a>
+        <a href="#transparencia">Transparência</a>
+      </nav>
+      <a class="brand" href="#inicio" aria-label="Costa Azul FC - Início"><strong>CAFC</strong><span>Costa Azul <br>Futebol Clube</span></a>
+      <div class="actions">
+        <a class="login" href="#perfil">Fazer login</a>
+        <a class="btn store" href="#lojas">Lojas oficiais</a>
+      </div>
+    </div>
+  </header>
+  <section id="cover" aria-label="Costa Azul Futebol Clube" hidden>
+    <div class="stadium">
+      <video muted playsinline loop preload="none" poster="assets/fans.jpg" aria-label="Vista aérea de um estádio de futebol"></video>
+      <button class="pause" aria-label="Reproduzir vídeo">▶</button>
+    </div>
+    <a href="#ingressos" class="campaign">
+      <img src="assets/players.jpg" alt="">
+      <div class="wrap">
+        <span>Campeonato Paulista 2027</span>
+        <h2>Estamos de volta!</h2>
+        <span class="btn">Ver ingressos</span>
+      </div>
+    </a>
+  </section>
+  <main id="content"></main>
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <a class="brand" href="#inicio"><strong>CAFC</strong><span>Costa Azul<br>Futebol Clube</span></a>
+        <div><b>Clube</b><a href="#historia">História</a><a href="#transparencia">Transparência</a><a href="#lojas">Lojas oficiais</a></div>
+        <div><b>Futebol</b><a href="#masculino">Masculino</a><a href="#feminino">Feminino</a><a href="#ingressos">Ingressos</a></div>
+        <div><b>Torcida</b><a href="#todas-noticias">Notícias</a><a href="#albuns">Álbuns</a><a href="#tv">TV Costa Azul</a><a href="#perfil">Meu perfil</a></div>
+        <form id="newsletter"><b>Receba as novidades do clube</b><div><input aria-label="E-mail" name="email" type="email" placeholder="Seu e-mail" required><button class="btn">Cadastrar</button></div><small role="status">Cadastro demonstrativo neste dispositivo.</small></form>
+      </div>
+      <small>© 2027 Costa Azul Futebol Clube · Conteúdo demonstrativo</small>
+    </div>
+  </footer>
+  <dialog aria-label="Galeria de fotos">
+    <button class="close" aria-label="Fechar">×</button>
+    <img alt="">
+    <div class="controls"><button class="arrow prev" data-photo="-1" aria-label="Foto anterior"></button><span></span><button class="arrow" data-photo="1" aria-label="Próxima foto"></button></div>
+  </dialog>
+</body>
+</html>
