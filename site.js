@@ -36,12 +36,23 @@ function athletes() {
   return `<div class="grid">${elenco.map(([name, position]) => `
     <div class="player"><div><h3>${name}</h3><p>${position}</p></div></div>`).join('')}</div>`
 }
+function sponsors() {
+  return `<section class="sponsors" aria-labelledby="partners-title">
+    <div class="wrap section">
+      <h2 id="partners-title">Patrocinadores de 2026</h2>
+      <div class="logos">${patrocinadores.map(([name,x,y]) => `
+        <span role="img" aria-label="${name}" title="${name}" style="--x:${x};--y:${y}"></span>`).join('')}</div>
+      ${source(instagram + 'p/Dak9YlVgMf1/', 'Ver cartaz do Cafezal no Instagram')}
+    </div>
+  </section>`
+}
 function home() {
   return `<div class="latest">${carousel('Notícias do Cafezal', cards(), 'noticias', 'Ver todas as notícias')}</div>
     <div class="squads">${carousel('Elenco 2026', athletes(), 'elenco', 'Ver elenco completo')}</div>
     <section class="wrap section"><div class="heading"><h2>Álbuns</h2><a href="#albuns">Ver todos</a></div>${albums()}</section>
     <section class="channel">${image('torcida')}<div class="wrap"><h2>Torcida do Cafezal</h2><p>Veja os bastidores no Instagram do clube.</p>
-      <a class="btn" href="${instagram}" target="_blank" rel="noopener">@cafezal1987</a></div></section>`
+      <a class="btn" href="${instagram}" target="_blank" rel="noopener">@cafezal1987</a></div></section>
+    ${sponsors()}`
 }
 function albums() {
   return `<div class="grid">${albuns.map(([name, file, ...rest], i) => `<a class="card" href="#album-${i+1}"><figure>${image(file)}</figure><h3>${name}</h3><small>${rest.length+1} fotos</small></a>`).join('')}</div>`

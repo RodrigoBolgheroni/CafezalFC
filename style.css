@@ -105,6 +105,27 @@ figure img[src$="acesso.jpg"]{object-position:center 48%}
 .player h3{font-size:28px}
 .channel{padding:78px 0}
 .channel p{font-size:20px}
+.sponsors{background:#080a0f;color:white;text-align:center}
+.logos{display:grid;grid-template-columns:repeat(8,1fr);align-items:center;justify-items:center;gap:20px 8px;margin:34px 0}
+.logos span{
+  display:block;
+  --w:112;
+  --h:112;
+  width:80%;
+  aspect-ratio:var(--w) / var(--h);
+  background:url(assets/patrocinadores-2026.webp) no-repeat;
+  background-size:calc(108000% / var(--w)) auto;
+  background-position:calc((var(--x) - var(--w)/2) * 100% / (1080 - var(--w))) calc((var(--y) - var(--h)/2) * 100% / (1350 - var(--h)));
+  border-radius:5px;
+}
+.logos span:nth-child(-n+8){border-radius:50%}
+.logos span:nth-child(9){--w:100;--h:120;width:68%}
+.logos span:nth-child(11){--w:96;--h:106;width:70%}
+.logos span:nth-child(12){--w:120;--h:58}
+.logos span:nth-child(14){--w:142;--h:36;width:96%}
+.logos span:nth-child(15){--w:156;--h:68;width:100%}
+.logos span:nth-child(16){--w:160;--h:50;width:100%;filter:brightness(1.8)}
+.sponsors .source{margin:0 auto;color:#c6d8ff}
 footer{padding:55px 0 28px}
 .foot{grid-template-columns:repeat(4,1fr);margin-bottom:40px;align-items:start}
 .foot div a,.foot b,.foot small{display:block;margin-bottom:8px}
@@ -141,6 +162,7 @@ dialog .controls{justify-content:center;padding:15px}
   .league,.when{font-size:15px}
 }
 @media(max-width:850px){
+  .logos{grid-template-columns:repeat(4,1fr)}
   .fixtures{height:106px}
   #game{display:grid;grid-template-columns:1fr 1fr;row-gap:6px}
   .versus{grid-column:1/-1;grid-row:1;justify-content:center}
@@ -153,6 +175,7 @@ dialog .controls{justify-content:center;padding:15px}
   .page .grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:650px){
+  .logos{grid-template-columns:repeat(2,1fr);gap:12px}
   body{display:flex;flex-direction:column}
   .fixtures{order:1;height:108px;gap:0}
   main,footer{order:2}

@@ -1,6 +1,18 @@
 const liga = 'https://uniligas.com.br/times/375?campeonato_id=37'
 const instagram = 'https://www.instagram.com/cafezal1987/'
 
+// Centros dos logos no cartaz de 9 de julho (1080 × 1350).
+const patrocinadores = [
+  ['Trato Fino', 888, 77], ['Manoel Bar', 1012, 78],
+  ['You Care', 890, 213], ['Fisioterapia Jardim', 1012, 213],
+  ['Arcon Climatização', 892, 356], ['Haras Coração de Cavalo', 1015, 353],
+  ['SC Garage', 888, 493], ['Fabricando Sonhos', 1015, 493],
+  ['Varejão Selecta', 878, 664], ['Lava-Rápido Família', 1013, 674],
+  ['RC Performance', 886, 810], ['Cafezais Pães Congelados', 1009, 817],
+  ['V.J. Parafusos', 1006, 925], ['Bione Som', 1001, 1019],
+  ['Maracenaria', 993, 1124], ['ILEK Materiais para Construção', 993, 1239]
+]
+
 // Resultados da Liga de Futebol de São Bernardo do Campo, em ordem de jogo.
 const jogos = [
   ['30/08', 'Quartas de final', 'Rua da Bica', 3, 1, 'Cafezal FC', 'Arena Vila São Pedro'],
