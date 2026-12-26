@@ -114,7 +114,20 @@ figure img[src$="acesso.jpg"]{object-position:center 48%}
 .foot .networks{font-size:21px;gap:0;justify-content:flex-start}
 .foot .networks a{display:grid;margin:0;color:white}
 .foot .networks>*{min-width:36px}
-.sponsors{background:#080a0f;color:white;text-align:center}
+.sponsors{position:relative;isolation:isolate;background:#081432;color:white;text-align:center;overflow:hidden}
+.sponsors::before{
+  content:"";
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:min(92vw, 610px);
+  aspect-ratio:1;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  z-index:-1;
+  background:url(assets/escudo.png) center/contain no-repeat;
+  opacity:.13;
+}
 .logos{display:grid;grid-template-columns:repeat(8,1fr);align-items:center;justify-items:center;gap:20px 8px;margin:34px 0}
 .logos span{
   display:block;
@@ -187,6 +200,7 @@ dialog .controls{justify-content:center;padding:15px}
   .page .grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:650px){
+  .sponsors::before{width:145vw}
   .logos{grid-template-columns:repeat(2,1fr);gap:12px}
   body{display:flex;flex-direction:column}
   .fixtures{order:1;height:108px;gap:0}
