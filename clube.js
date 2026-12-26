@@ -59,14 +59,14 @@ const albuns = [
   ['Primeira Divisão 2026', 'acesso', 'oitavas', 'resultado']
 ]
 
-// Nomes esportivos e posições publicados pela Liga para a temporada de 2026.
+// Nomes esportivos, posições e identificadores das fotos publicadas pela Liga em 2026.
 const elenco = [
-  ['Dijogue','Goleiro'], ['Grego','Goleiro'], ['Maykão','Goleiro'],
-  ['Amorim','Lateral direito'], ['Batata','Lateral esquerdo'], ['Jean','Lateral esquerdo'],
-  ['Robinho','Lateral esquerdo'], ['Nery','Zagueiro'], ['Renanzão','Zagueiro'],
-  ['Ricardo','Zagueiro'], ['Rincon','Zagueiro'], ['Sivi','Zagueiro'],
-  ['Caíque','Meio-campo'], ['Danilo','Meio-campo'], ['Guga','Meio-campo'],
-  ['Jhonatan Russo','Meio-campo'], ['Kuka','Meio-campo'], ['Mazinho','Meio-campo'],
-  ['Meireles','Meio-campo'], ['Soneca','Meio-campo'], ['Alinho','Atacante'],
-  ['Bolt','Atacante'], ['Capetinha','Atacante'], ['Rego','Atacante'], ['Robinho','Atacante']
+  ['Dijogue','Goleiro',9095], ['Grego','Goleiro',156], ['Maykão','Goleiro',9219],
+  ['Amorim','Lateral direito',2106], ['Batata','Lateral esquerdo',5841], ['Jean','Lateral esquerdo',2278],
+  ['Robinho','Lateral esquerdo',8892], ['Nery','Zagueiro',2258], ['Renanzão','Zagueiro',2403],
+  ['Ricardo','Zagueiro',92], ['Rincon','Zagueiro',1516], ['Sivi','Zagueiro',1446],
+  ['Ronaldinho','Meio-campo',8888], ['Danilo','Meio-campo',8891], ['Guga','Meio-campo',311],
+  ['Jhonatan Russo','Meio-campo',641], ['Kuka','Meio-campo',1478], ['Mazinho','Meio-campo',1932],
+  ['Meireles','Meio-campo',8546], ['Soneca','Meio-campo',2865], ['Alinho','Atacante',6885],
+  ['Bolt','Atacante',121], ['Capetinha','Atacante',1487], ['Rego','Atacante',2494], ['Robinho','Atacante',3003]
 ]

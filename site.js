@@ -33,8 +33,11 @@ function carousel(title, items, link, label) {
   </section>`
 }
 function athletes() {
-  return `<div class="grid">${elenco.map(([name, position]) => `
-    <div class="player"><div><h3>${name}</h3><p>${position}</p></div></div>`).join('')}</div>`
+  return `<div class="grid roster">${elenco.map(([name, position, id]) => `
+    <a class="player" href="https://uniligas.com.br/atletas/${id}?campeonato_id=37&visita=1" rel="noopener" target="_blank">
+      <img src="assets/elenco/${id}.jpg" alt="" width="400" height="400" loading="lazy">
+      <div><h3>${name}</h3><p>${position}</p></div>
+    </a>`).join('')}</div>`
 }
 function sponsors() {
   return `<section class="sponsors" aria-labelledby="partners-title">
