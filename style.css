@@ -123,15 +123,13 @@ figure img[src$="acesso.jpg"]{object-position:center 48%}
 .sponsors::before{
   content:"";
   position:absolute;
-  top:50%;
-  left:50%;
-  width:min(92vw, 610px);
-  aspect-ratio:1;
-  transform:translate(-50%,-50%);
-  border-radius:50%;
+  inset:-40%;
   z-index:-1;
-  background:url(assets/escudo.png) center/contain no-repeat;
-  opacity:.13;
+  --tile:144px;
+  background:url(assets/escudo.png) center/var(--tile) var(--tile) repeat;
+  mask:radial-gradient(circle closest-side,black 98%,transparent 100%) center/var(--tile) var(--tile) repeat;
+  transform:rotate(-14deg);
+  opacity:.065;
 }
 .logos{display:grid;grid-template-columns:repeat(8,1fr);align-items:center;justify-items:center;gap:20px 8px;margin:34px 0}
 .logos span{
@@ -207,7 +205,7 @@ dialog .controls{justify-content:center;padding:15px}
   .page .grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:650px){
-  .sponsors::before{width:145vw}
+  .sponsors::before{--tile:108px}
   .logos{grid-template-columns:repeat(2,1fr);gap:12px}
   body{display:flex;flex-direction:column}
   .fixtures{order:1;height:108px;gap:0}
