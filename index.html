@@ -3,46 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Costa Azul FC</title>
+  <title>Cafezal Futebol Clube</title>
+  <meta name="description" content="História, jogos, elenco e fotos do Cafezal Futebol Clube, de São Bernardo do Campo.">
+  <link rel="icon" href="assets/escudo.png">
   <link rel="stylesheet" href="style.css">
   <script defer src="clube.js"></script>
   <script defer src="site.js"></script>
 </head>
 <body>
-  <section class="wrap fixtures" aria-label="Agenda de jogos">
+  <section class="wrap fixtures" aria-label="Resultados de 2026">
     <button class="arrow prev" data-game="-1" aria-label="Jogo anterior"></button>
     <div id="game" aria-live="polite"></div>
-    <button class="arrow" data-game="1" aria-label="Próximo jogo"></button>
+    <button class="arrow" data-game="1" aria-label="Jogo seguinte"></button>
   </section>
   <header>
     <div class="wrap bar">
       <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i></i></button>
       <nav id="nav" aria-label="Principal">
         <a href="#historia">História</a>
-        <details><summary>Notícias</summary><div><a href="#noticias">Futebol masculino</a><a href="#noticias-f">Futebol feminino</a></div></details>
-        <details><summary>Futebol</summary><div><a href="#masculino">Masculino</a><a href="#feminino">Feminino</a></div></details>
-        <a href="#ingressos">Ingressos</a>
+        <a href="#noticias">Notícias</a>
+        <a href="#jogos">Jogos</a>
+        <a href="#elenco">Elenco</a>
         <a href="#albuns">Álbuns</a>
-        <a href="#transparencia">Transparência</a>
       </nav>
-      <a class="brand" href="#inicio" aria-label="Costa Azul FC - Início"><strong>CAFC</strong><span>Costa Azul <br>Futebol Clube</span></a>
+      <a class="brand" href="#inicio" aria-label="Cafezal FC - Início"><img src="assets/escudo.png" alt=""></a>
       <div class="actions">
-        <a class="login" href="#perfil">Fazer login</a>
-        <a class="btn store" href="#lojas">Lojas oficiais</a>
+        <a class="btn store" href="https://www.instagram.com/cafezal1987/" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
   </header>
-  <section id="cover" aria-label="Costa Azul Futebol Clube" hidden>
+  <section id="cover" hidden>
     <div class="stadium">
-      <video muted playsinline loop preload="none" poster="assets/fans.jpg" aria-label="Vista aérea de um estádio de futebol"></video>
-      <button class="pause" aria-label="Reproduzir vídeo">▶</button>
-    </div>
-    <a href="#ingressos" class="campaign">
-      <img src="assets/players.jpg" alt="">
+      <img src="assets/campo.jpg" alt="Atleta do Cafezal em campo com a camisa branca">
       <div class="wrap">
-        <span>Campeonato Paulista 2027</span>
-        <h2>Estamos de volta!</h2>
-        <span class="btn">Ver ingressos</span>
+        <span>São Bernardo do Campo · Desde 1987</span>
+        <h1>Cafezal<br>Futebol Clube</h1>
+        <a class="btn" href="#historia">Conheça o clube</a>
+      </div>
+    </div>
+    <a href="#jogos" class="campaign">
+      <img src="assets/acesso.jpg" alt="Elenco do Cafezal e a torcida com a bandeira do clube">
+      <div class="wrap">
+        <span>Primeira Divisão de SBC · 2026</span>
+        <h2>O jogo do acesso</h2>
+        <span class="btn">Ver resultados</span>
       </div>
     </a>
   </section>
@@ -50,19 +54,19 @@
   <footer>
     <div class="wrap">
       <div class="foot">
-        <a class="brand" href="#inicio"><strong>CAFC</strong><span>Costa Azul<br>Futebol Clube</span></a>
-        <div><b>Clube</b><a href="#historia">História</a><a href="#transparencia">Transparência</a><a href="#lojas">Lojas oficiais</a></div>
-        <div><b>Futebol</b><a href="#masculino">Masculino</a><a href="#feminino">Feminino</a><a href="#ingressos">Ingressos</a></div>
-        <div><b>Torcida</b><a href="#todas-noticias">Notícias</a><a href="#albuns">Álbuns</a><a href="#tv">TV Costa Azul</a><a href="#perfil">Meu perfil</a></div>
-        <form id="newsletter"><b>Receba as novidades do clube</b><div><input aria-label="E-mail" name="email" type="email" placeholder="Seu e-mail" required><button class="btn">Cadastrar</button></div><small role="status">Cadastro demonstrativo neste dispositivo.</small></form>
+        <a class="brand" href="#inicio"><img src="assets/escudo.png" alt="Cafezal Futebol Clube"></a>
+        <div><b>Clube</b><a href="#historia">História</a><a href="#noticias">Notícias</a></div>
+        <div><b>Futebol</b><a href="#elenco">Elenco</a><a href="#jogos">Resultados</a></div>
+        <div><b>Torcida</b><a href="#albuns">Álbuns</a><a href="https://www.instagram.com/cafezal1987/" target="_blank" rel="noopener">@cafezal1987</a></div>
       </div>
-      <small>© 2027 Costa Azul Futebol Clube · Conteúdo demonstrativo</small>
+      <small>© Cafezal Futebol Clube · São Bernardo do Campo, SP</small>
     </div>
   </footer>
   <dialog aria-label="Galeria de fotos">
     <button class="close" aria-label="Fechar">×</button>
     <img alt="">
-    <div class="controls"><button class="arrow prev" data-photo="-1" aria-label="Foto anterior"></button><span></span><button class="arrow" data-photo="1" aria-label="Próxima foto"></button></div>
+    <div class="controls"><button class="arrow prev" data-photo="-1" aria-label="Foto anterior"></button><span aria-live="polite"></span><button class="arrow" data-photo="1" aria-label="Próxima foto"></button></div>
+    <a class="credit" target="_blank" rel="noopener"></a>
   </dialog>
 </body>
 </html>
